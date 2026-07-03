@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dua Deck — Random Dua Generator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+
+    <header class="app-header">
+      <p class="eyebrow">Hikmah Dua Deck</p>
+      <h1>A dua for this moment</h1>
+      <p class="sub">Tap the card to draw a random dua, or filter by category first.</p>
+    </header>
+
+    <nav class="filters" id="filters"></nav>
+
+    <main class="deck">
+      <div class="card" id="card">
+        <p class="category-tag" id="card-category">—</p>
+        <p class="arabic" id="card-arabic">بِسْمِ اللَّهِ</p>
+        <p class="translit" id="card-translit">Tap draw to begin</p>
+        <p class="meaning" id="card-meaning"></p>
+      </div>
+
+      <div class="controls">
+        <button class="draw-btn" id="draw-btn">Draw a dua</button>
+        <p class="counter" id="counter">0 duas drawn</p>
+      </div>
+    </main>
+
+    <footer>
+      <p>Dua Deck — a small app built by Hikmah with functions, loops, arrays &amp; objects.</p>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
